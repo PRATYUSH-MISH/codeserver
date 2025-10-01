@@ -2,7 +2,7 @@ const ACTIONS =
 
 {
     JOIN: 'join',
-    JOINED: 'joined',
+    JOINED: 'joine',
     USER_DISCONNECT: 'user-disconnect', // Updated name
     CODE_CHANGE: 'code-change',
     SYNC_CODE: 'sync-code',
